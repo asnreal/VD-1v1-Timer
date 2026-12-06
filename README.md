@@ -63,3 +63,5 @@ To change them, click **⚙ > Change hotkeys…**, click a key, then press the n
 - **Show detection details**: shows the live numbers behind each reading. These help when something reads wrong.
 
 For brighter, clearer maps, see [VD Shaders](https://github.com/asnreal/VD-Shaders).
+
+This timer is also built into [VD Suite](https://github.com/asnreal/VD-Suite), along with the shaders and map callouts.
