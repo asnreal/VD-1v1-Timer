@@ -65,3 +65,7 @@ To change them, click **⚙ > Change hotkeys…**, click a key, then press the n
 For brighter, clearer maps, see [VD Shaders](https://github.com/asnreal/VD-Shaders).
 
 This timer is also built into [VD Suite](https://github.com/asnreal/VD-Suite), along with the shaders and map callouts.
+
+## License
+
+VD 1v1 Timer is free to use, but you may not republish or redistribute it. Share the link to this page instead. See [LICENSE](LICENSE) for the details.
