@@ -1,6 +1,37 @@
-# VD 1v1 Timer
+> [!IMPORTANT]
+> **IF YOU WANT THE FULL MAINTAINED EXPERIENCE OF VD SHADERS, GO TO [VD SUITE](https://github.com/asnreal/VD-Suite)**
 
-A timer overlay for 1v1s in the Roblox game Violence District. It watches the survivor's portrait in the HUD and times the round by itself: time in chase, time off chase and time after the first hit. It stops when the survivor goes down. It only reads the screen and doesn't change the game.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/asnreal/VD-Suite/main/assets/Unishade.png" width="104" alt="VD icon"/>
+</p>
+
+<h1 align="center">VD 1v1 Timer</h1>
+
+<p align="center">
+  A chase timer for 1v1s in the Roblox game <b>Violence District</b>.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-Windows-a8121f" alt="Windows"/>
+  <img src="https://img.shields.io/badge/python-3.10%2B-a8121f" alt="Python 3.10 or newer"/>
+</p>
+
+It watches the survivor's portrait in the HUD and times the round by itself: time in chase, time off chase and time after the first hit. It stops when the survivor goes down. It only reads the screen and doesn't change the game.
+
+> [!TIP]
+> [VD Suite](https://github.com/asnreal/VD-Suite) has this timer built in, with a Setup and no Python needed.
+
+## What it shows
+
+| | |
+|---|---|
+| ⏱️ **Total** | The whole round |
+| 🔴 **In chase** | Time in chase, with the length of the current chase |
+| 🔵 **Off chase** | Time out of chase |
+| 🟠 **After hit** | Time since the survivor was first hit, and when the hit happened |
+| 📊 **Stats** | Number of chases, the longest chase, and your last 5 rounds |
+
+Every round is also saved to `results.csv`.
 
 ## How to install
 
@@ -21,16 +52,8 @@ A timer overlay for 1v1s in the Roblox game Violence District. It watches the su
 
 Play the game in windowed or borderless mode, and don't minimize it.
 
-## What it shows
-
-- **Total**: the whole round
-- **In chase** and **off chase**, with the length of the current chase
-- **After hit**: time since the survivor was first hit, and when the hit happened
-- Number of chases, the longest chase, and your last 5 rounds
-
-Every round is also saved to `results.csv`.
-
-## How it reads the portrait
+<details>
+<summary><b>How it reads the portrait</b></summary>
 
 | Portrait shows | Means |
 |---|---|
@@ -41,11 +64,17 @@ Every round is also saved to `results.csv`.
 
 A hit only counts after the claw has shown for over half a second, so a one-frame flash can't trigger it. A grey wall behind the HUD isn't mistaken for the chase glow. The timer also learns what each survivor looks like when idle, so grey or white clothes don't count as a chase. Press F6 while the survivor is idle, not mid-chase.
 
-## Manual mode
+</details>
+
+<details>
+<summary><b>Manual mode</b></summary>
 
 Click **AUTO** in the top-left of the timer to switch to **MANUAL**. It's a plain stopwatch: **F6** starts and stops it, and **F8** marks a chase on or off.
 
-## Hotkeys
+</details>
+
+<details>
+<summary><b>Hotkeys</b></summary>
 
 | Key | Does |
 |---|---|
@@ -55,16 +84,29 @@ Click **AUTO** in the top-left of the timer to switch to **MANUAL**. It's a plai
 
 To change them, click **⚙ > Change hotkeys…**, click a key, then press the new one. If an F-key does nothing, your keyboard may need **Fn** held for it, so pick a different key.
 
-## Settings (⚙)
+</details>
+
+<details>
+<summary><b>Settings (⚙)</b></summary>
 
 - **Auto-start when the first chase begins**: starts the timer without F6.
 - **Beep when the survivor is downed**
 - **Chase sensitivity**: raise it if chases aren't picked up. Lower it if idle counts as chase.
 - **Show detection details**: shows the live numbers behind each reading. These help when something reads wrong.
 
-For brighter, clearer maps, see [VD Shaders](https://github.com/asnreal/VD-Shaders).
+</details>
 
-This timer is also built into [VD Suite](https://github.com/asnreal/VD-Suite), along with the shaders and map callouts.
+## The other apps
+
+| App | What it is |
+|---|---|
+| [VD Suite](https://github.com/asnreal/VD-Suite) | This timer, VD Shaders and callouts that switch to the map by themselves, in one app |
+| [VD Shaders](https://github.com/asnreal/VD-Shaders) | Brighter, clearer maps |
+| [ImageOverlay](https://github.com/asnreal/ImageOverlay) | Map callouts |
+
+## Credits
+
+Made by **asnreal**.
 
 ## License
 
